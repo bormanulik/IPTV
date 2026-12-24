@@ -1,4 +1,6 @@
 #EXTM3U 
+#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 24.12.26
+http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 #EXTINF:-1  group-title="КиноЗал18+"  tvg-id="babes-tv"  tvg-logo="https://app.playlistbox.com/icon/Ol64rgEeNLQpPAxOX1M7Yav3GnwkqmBz.png"   tvg-name="Babes TV", Babes TV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1  group-title="КиноЗал18+"  tvg-id="brazzers-tv-europe"  tvg-logo="https://app.playlistbox.com/icon/keYB3LgjD7G8WdoDA0xAXpwKq5mPJvV9.png"   tvg-name="Brazzers TV Europe", Brazzers TV Europe
