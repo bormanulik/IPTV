@@ -1,5 +1,5 @@
 #EXTM3U 
-#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 29.12.26
+#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 30.12.26
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 #EXTINF:-1  group-title="КиноЗал18+"  tvg-id="babes-tv"  tvg-logo="https://app.playlistbox.com/icon/Ol64rgEeNLQpPAxOX1M7Yav3GnwkqmBz.png"   tvg-name="Babes TV", Babes TV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
@@ -19,39 +19,39 @@ http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1  group-title="КиноЗал18+"  tvg-id="no_epg_xxx"  tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png"   tvg-name="Reality Kings TV", Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:0,Babes
+#EXTINF:-1  group-title="КиноЗал18+",Babes
 http://bl2.provds.pw/~301736866344971684F72592E3632/37449/hls/pl.m3u8
-#EXTINF:0,Barely Legal TV
+#EXTINF:-1  group-title="КиноЗал18+",Barely Legal TV
 http://bl2.provds.pw/~301736866344971684F72592E3632/23879/hls/pl.m3u8
-#EXTINF:0,Blue Hustler
+#EXTINF:-1  group-title="КиноЗал18+",Blue Hustler
 http://bl2.provds.pw/~301736866344971684F72592E3632/38940/hls/pl.m3u8
-#EXTINF:0,Brazzers TV
+#EXTINF:-1  group-title="КиноЗал18+",Brazzers TV
 http://bl2.provds.pw/~301736866344971684F72592E3632/26382/hls/pl.m3u8
-#EXTINF:0,Brazzers TV Europe
+#EXTINF:-1  group-title="КиноЗал18+",Brazzers TV Europe
 http://bl2.provds.pw/~301736866344971684F72592E3632/62847/hls/pl.m3u8
-#EXTINF:0,Dorcel TV
+#EXTINF:-1  group-title="КиноЗал18+",Dorcel TV
 http://bl2.provds.pw/~301736866344971684F72592E3632/92273/hls/pl.m3u8
-#EXTINF:0,Eroxxx
+#EXTINF:-1  group-title="КиноЗал18+",Eroxxx
 http://bl2.provds.pw/~301736866344971684F72592E3632/54982/hls/pl.m3u8
-#EXTINF:0,Hustler HD
+#EXTINF:-1  group-title="КиноЗал18+",Hustler HD
 http://bl2.provds.pw/~301736866344971684F72592E3632/93665/hls/pl.m3u8
-#EXTINF:0,Penthouse Gold
+#EXTINF:-1  group-title="КиноЗал18+",Penthouse Gold
 http://bl2.provds.pw/~301736866344971684F72592E3632/95026/hls/pl.m3u8
-#EXTINF:0,Penthouse Quickies
+#EXTINF:-1  group-title="КиноЗал18+",Penthouse Quickies
 http://bl2.provds.pw/~301736866344971684F72592E3632/47354/hls/pl.m3u8
-#EXTINF:0,Playboy TV
+#EXTINF:-1  group-title="КиноЗал18+",Playboy TV
 http://bl2.provds.pw/~301736866344971684F72592E3632/47722/hls/pl.m3u8
-#EXTINF:0,Private TV HD
+#EXTINF:-1  group-title="КиноЗал18+",Private TV HD
 http://bl2.provds.pw/~301736866344971684F72592E3632/54375/hls/pl.m3u8
-#EXTINF:0,Redlight HD
+#EXTINF:-1  group-title="КиноЗал18+",Redlight HD
 http://bl2.provds.pw/~301736866344971684F72592E3632/90254/hls/pl.m3u8
-#EXTINF:0,Vivid Red HD
+#EXTINF:-1  group-title="КиноЗал18+",Vivid Red HD
 http://bl2.provds.pw/~301736866344971684F72592E3632/91663/hls/pl.m3u8
-#EXTINF:0,XXL
+#EXTINF:-1  group-title="КиноЗал18+",XXL
 http://bl2.provds.pw/~301736866344971684F72592E3632/26472/hls/pl.m3u8
-#EXTINF:0,О-la-la
+#EXTINF:-1  group-title="КиноЗал18+",О-la-la
 http://bl2.provds.pw/~301736866344971684F72592E3632/27452/hls/pl.m3u8
-#EXTINF:0,Шалун ТВ
+#EXTINF:-1  group-title="КиноЗал18+",Шалун ТВ
 http://bl2.provds.pw/~301736866344971684F72592E3632/43882/hls/pl.m3u8
 #EXTINF:-1  group-title="Кино_пакет" ,Желание Между Нами 9 / The Desire Between Us 9
 https://video5.tizam.cc/films/desire-between-us-9.mp4
